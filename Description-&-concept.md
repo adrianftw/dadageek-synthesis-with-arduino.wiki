@@ -1,10 +1,13 @@
-# The Chordada
+# ChordDada
 
-The Chordada is chord generating bass guitar modification. As the player plays notes on the top 3 strings, they can also select chords that play along with their notes.
+ChordDada is a bass guitar modification that generates chords in the same key as bass notes as they're played. This is controlled by a softpot on the fretboard where the user can select the type of chord they would like matched with each bass note.
 
 The Chordada is mounted in place of the G string against the nut of the fretboard, and spans over 5 frets.
 
 ![](https://uploads-ssl.webflow.com/5ca83713d27f4d2b6677d2d1/5f5012c4e34e72272ea81d5e_Screen%20Shot%202020-09-02%20at%204.46.30%20PM.png)
+
+### How it works
+* Chordada will either recognize notes from note frequencies coming from the bass guitar, or by reading midi notes converted by the [Sonnus-Bass-to-MIDI Converter](https://www.guitarcenter.com/Sonuus/B2M-Universal-Bass-to-MIDI-Converter.gc) converter.
 
 ### User story
 
