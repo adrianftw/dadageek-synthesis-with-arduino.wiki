@@ -4,7 +4,7 @@ The Chordada is chord generating bass guitar modification. As the player plays n
 
 The Chordada is mounted in place of the G string against the nut of the fretboard, and spans over 5 frets.
 
-![](https://uploads-ssl.webflow.com/5ca83713d27f4d2b6677d2d1/5f4f0cbb3f2bb61ade3bf342_Screen%20Shot%202020-09-01%20at%2010.08.16%20PM.png)
+![](https://uploads-ssl.webflow.com/5ca83713d27f4d2b6677d2d1/5f5012c4e34e72272ea81d5e_Screen%20Shot%202020-09-02%20at%204.46.30%20PM.png)
 
 ### User story
 
