@@ -7,7 +7,9 @@ The Chordada is mounted in place of the G string against the nut of the fretboar
 ![](https://uploads-ssl.webflow.com/5ca83713d27f4d2b6677d2d1/5f5012c4e34e72272ea81d5e_Screen%20Shot%202020-09-02%20at%204.46.30%20PM.png)
 
 ### How it works
-* Chordada will either recognize notes from note frequencies coming from the bass guitar, or by reading midi notes converted by the [Sonnus-Bass-to-MIDI Converter](https://www.guitarcenter.com/Sonuus/B2M-Universal-Bass-to-MIDI-Converter.gc) converter.
+* Chordada will either recognize notes from note frequencies coming from the bass guitar or by reading MIDI notes converted by the [Sonnus-Bass-to-MIDI Converter](https://www.guitarcenter.com/Sonuus/B2M-Universal-Bass-to-MIDI-Converter.gc) converter.
+* As notes are read by Chordada, it outputs chords in the same key as the notes
+* Chords are selected by the player through a [Softpot](https://microcontrollershop.com/product_info.php?products_id=2611&gclid=Cj0KCQjw-af6BRC5ARIsAALPIlXsVVRlomef4u-qKmeVVTuqCxY-8eweq3oDOr_u1WOilwMhCvBxPasaAlL3EALw_wcB)
 
 ### User story
 
