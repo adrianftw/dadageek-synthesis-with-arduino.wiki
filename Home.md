@@ -1,2 +1,1 @@
-Welcome to the dadageek-synthesis-with-arduino wiki!
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/jaLnzxe" data-context="false" ><a href="//imgur.com/a/jaLnzxe"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](https://uploads-ssl.webflow.com/5ca83713d27f4d2b6677d2d1/5f4f06955c591d33c6ec6316_Screen%20Shot%202020-09-01%20at%209.27.28%20PM.png)
